@@ -38,4 +38,4 @@ The separate binary verification and replay tools require local game files or or
 
 ## Acknowledgments
 
-Thanks to slopkhayzo for Raw Input Mouse Fix, which made this work possible. QBCamera was developed with assistance from ChatGPT.
+Thanks to slopkhayzo for Raw Input Mouse Fix, which made this work possible. QBCamera was developed with assistance from AI.
