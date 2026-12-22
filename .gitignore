@@ -1,0 +1,12 @@
+*.asi
+*.dll
+*.exe
+*.res
+*.log
+*.zip
+*.mp4
+*.pyc
+__pycache__/
+.venv/
+.zig-cache/
+zig-out/

@@ -1,0 +1,64 @@
+QBCamera 1.0.0
+Recoil smoothing for Quantum Break on Steam, DX11 x64
+
+INSTALL OR UPDATE
+
+1. Close Quantum Break. Keep a copy of your previous ASI outside the game
+   folder if you want to roll back.
+2. Copy ONLY QBCamera.asi beside QuantumBreak.exe in the dx11 folder.
+   Replace the old QBCamera.asi. Keep only one copy in the loader paths.
+3. Start the game normally. The fix turns on automatically during gameplay.
+
+Keep your working x64 ASI loader, QBMouseFix 1.0.0 with raw input enabled,
+QBFixes and Luma. Leave QBRender removed. No INI change, launch option,
+or replacement DLL is needed. The package contains no game files or loader.
+
+NORMAL PLAY
+
+Aim with the right mouse button and fire with the left. The fix smooths
+the visible return from recoil for the heavy pistol and shotgun. The first
+kick, weapon timing and simulated aim stay as before. Letting go of aim
+stops smoothing. Normal play has no timer, startup beep or shot sounds.
+
+Allow a few seconds when gameplay first loads. The background search can
+cause a brief hitch. Shots fired before it finishes use the original view.
+The plugin checks for lost camera or weapon references and tries to find
+them again after a level change. If needed, toggle off and on in gameplay
+to force a fresh search.
+
+F7 toggles smoothing for the current session. Falling tones mean off.
+Rising tones mean on. Each new launch starts enabled. F8 controls
+QBMouseFix separately. QBCamera needs that fix enabled.
+
+STATUS AND OPTIONAL DIAGNOSTICS
+
+QBCamera.log beside the ASI is a small status log replaced on each launch.
+Look for ACTIVE after loading gameplay. A later OFF or lost_context line
+indicates a change. Ordinary play does not require a writable folder.
+
+If a problem comes back, use Shift+F6, wait for the start beep and reproduce
+it over the next 30 seconds. Two save tones mark completion. Keep the newest
+QBCamera100_*_T####.log and QBCamera.log before relaunching. A short video
+of the same take can help locate a visible hitch.
+
+Shift+F6    Record with smoothing. A chirp marks a full return to rest.
+F6          Record the original view with smoothing bypassed.
+F7          While recording, save the partial take and turn smoothing on.
+
+F6 or Shift+F6 during a take saves it and starts another. Each timed take
+returns to your previous on/off setting. A long low tone indicates a
+recording error. Detailed captures require write access beside the ASI.
+
+LIMITS AND REMOVAL
+
+Use the tested Steam DX11 build and the matching QBMouseFix. The Microsoft
+Store DX12 version, controllers and remapped aim or fire are unsupported.
+View position is approximate. The displayed view can briefly differ from
+simulated aim during recovery. Extreme motion, timing gaps, loss of focus,
+camera transitions or unsupported weapon timing can stop correction.
+This unsigned plugin runs inside the game. If it causes instability or
+the status log reports restored=0, exit the game.
+
+To remove it, close the game and remove QBCamera.asi. To roll back, replace
+that file with the 0.8.3 copy and press F7 in gameplay for quiet play.
+Leave the shared loader and your other mods in place.

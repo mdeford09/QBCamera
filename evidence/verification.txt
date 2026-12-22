@@ -1,0 +1,122 @@
+WORLD 0xa82f78 ?renderWorld@RendererInterfaceWrapper@rend@@QEAAXAEBVView@m@@AEAVSpaceInterfaceWrapper@2@1AEBV?$Vector3Template@M@4@@Z
+PRESENT 0xa82fc0 ?present@RendererInterfaceWrapper@rend@@QEAAXPEAUHWND__@@PEBUtagRECT@@1@Z
+PlayerCamera 0xb1d420 0
+PlayerCamera 0xb1d430 80
+WeaponFeature 0xb4af20 0
+WeaponFeature 0xb4af58 8
+Mouse counters including game-world updates checked
+Windows x64 DLL imports, relocations and section permissions OK
+Both View copies cover 0x10 to 0x2cf plus the zoom float at 0x2d0
+DLL fingerprints, renderer entries, double transform layout and projection composition verified
+QBCamera 1.0.0 Windows version resource verified
+0.8.3 detection, view math and measuring headers unchanged
+14/14 timers, silent auto-start after gameplay, suspended and resumed mode, quiet play past 24576 calls, F6 restart and F7 verified.
+Verified 870 temporary views and unmodified caller storage over 41671 call pairs.
+Recovered automatically after old player camera vanished and a replacement appeared.
+Automatic play without write access passed.
+Unsupported module stayed inactive.
+11/14 timers, silent auto-start after gameplay, suspended and resumed mode, quiet play past 24576 calls, F6 restart and F7 verified.
+Verified 675 temporary views and unmodified caller storage over 41671 call pairs.
+14/14 timers, silent auto-start after gameplay, suspended and resumed mode, quiet play past 24576 calls, F6 restart and F7 verified.
+Eight overlapping recoveries across play and capture. No extra tones.
+Verified 1102 temporary views and unmodified caller storage over 41671 call pairs.
+11/14 timers, silent auto-start after gameplay, suspended and resumed mode, quiet play past 24576 calls, F6 restart and F7 verified.
+Eight overlapping recoveries across play and capture. No extra tones.
+Verified 907 temporary views and unmodified caller storage over 41671 call pairs.
+56 synthetic moving aim trials at 90 to 240 Hz through 4.5 deg/view, largest expected pitch error 0.00000232 deg. Yaw preserved.
+1050 full-range synthetic trials, both profiles, -60 to +60 in 5 degree increments, 90 to 240 Hz, holding and sweeping. Max pitch error 0.00000508 deg. No invented translation at full up.
+QBCamera100_00000000_000000_000_35_T0001.log # complete world=487 present=487 viewReads=487 cameraReads=487 weaponReads=487 timerChanges=30 mouseReads=487 directions=1 positions=1
+Frozen view rejected
+QBCamera100_00000000_000000_000_35_T0002.log # complete world=3724 present=3724 viewReads=3724 cameraReads=3724 weaponReads=3724 timerChanges=30 mouseReads=3724 directions=1 positions=1
+14 of 59 pitch intervals changed
+Mouse presses without paired timer evidence excluded
+QBCamera100_00000000_000000_000_35_T0003.log # complete world=3738 present=3738 viewReads=3738 cameraReads=3738 weaponReads=3738 timerChanges=30 mouseReads=3738 directions=1 positions=1
+59 of 59 pitch intervals changed
+QBCamera100_00000000_000000_000_35_T0001.log # complete world=487 present=487 viewReads=487 cameraReads=487 weaponReads=487 timerChanges=30 mouseReads=487 directions=1 positions=1
+Frozen view rejected
+QBCamera100_00000000_000000_000_35_T0002.log # complete world=3724 present=3724 viewReads=3724 cameraReads=3724 weaponReads=3724 timerChanges=30 mouseReads=3724 directions=1 positions=1
+11 of 46 pitch intervals changed
+Mouse presses without paired timer evidence excluded
+QBCamera100_00000000_000000_000_35_T0003.log # complete world=3738 present=3738 viewReads=3738 cameraReads=3738 weaponReads=3738 timerChanges=30 mouseReads=3738 directions=1 positions=1
+46 of 46 pitch intervals changed
+QBCamera100_00000000_000000_000_35_T0001.log # complete world=487 present=487 viewReads=487 cameraReads=487 weaponReads=487 timerChanges=30 mouseReads=487 directions=1 positions=1
+Frozen view rejected
+QBCamera100_00000000_000000_000_35_T0002.log # complete world=3724 present=3724 viewReads=3724 cameraReads=3724 weaponReads=3724 timerChanges=37 mouseReads=3724 directions=1 positions=1
+14 of 59 pitch intervals changed
+Mouse presses without paired timer evidence excluded
+QBCamera100_00000000_000000_000_35_T0003.log # complete world=3738 present=3738 viewReads=3738 cameraReads=3738 weaponReads=3738 timerChanges=30 mouseReads=3738 directions=1 positions=1
+59 of 59 pitch intervals changed
+QBCamera100_00000000_000000_000_35_T0001.log # complete world=487 present=487 viewReads=487 cameraReads=487 weaponReads=487 timerChanges=30 mouseReads=487 directions=1 positions=1
+Frozen view rejected
+QBCamera100_00000000_000000_000_35_T0002.log # complete world=3724 present=3724 viewReads=3724 cameraReads=3724 weaponReads=3724 timerChanges=37 mouseReads=3724 directions=1 positions=1
+11 of 46 pitch intervals changed
+Mouse presses without paired timer evidence excluded
+QBCamera100_00000000_000000_000_35_T0003.log # complete world=3738 present=3738 viewReads=3738 cameraReads=3738 weaponReads=3738 timerChanges=30 mouseReads=3738 directions=1 positions=1
+46 of 46 pitch intervals changed
+071_pistol shot 1, 462.75 ms, 87 adjusted, largest pitch change 0.66130 deg before and 0.17529 deg after
+071_pistol shot 2, 463.97 ms, 88 adjusted, largest pitch change 0.61098 deg before and 0.15155 deg after
+071_pistol shot 3, 467.67 ms, 89 adjusted, largest pitch change 0.61098 deg before and 0.10574 deg after
+072_pistol shot 1, 467.18 ms, 89 adjusted, largest pitch change 0.72336 deg before and 0.22339 deg after
+072_pistol shot 2, 463.91 ms, 88 adjusted, largest pitch change 0.61022 deg before and 0.15147 deg after
+072_pistol shot 3, 465.11 ms, 88 adjusted, largest pitch change 0.61022 deg before and 0.12438 deg after
+072_pistol shot 4, 470.26 ms, 89 adjusted, largest pitch change 0.67401 deg before and 0.18080 deg after
+072_shotgun shot 1, 366.48 ms, 69 adjusted, largest pitch change 0.80155 deg before and 0.19476 deg after
+072_shotgun shot 2, 369.83 ms, 70 adjusted, largest pitch change 0.76413 deg before and 0.13478 deg after
+072_shotgun shot 3, 369.11 ms, 70 adjusted, largest pitch change 0.76413 deg before and 0.13712 deg after
+072_shotgun shot 4, 362.92 ms, 68 adjusted, largest pitch change 0.76413 deg before and 0.21731 deg after
+073_shotgun shot 1, 365.56 ms, 60 adjusted, largest pitch change 0.76353 deg before and 0.18975 deg after
+073_shotgun shot 2, 370.23 ms, 62 adjusted, largest pitch change 0.76353 deg before and 0.16325 deg after
+073_shotgun shot 3, 367.35 ms, 61 adjusted, largest pitch change 0.76353 deg before and 0.24235 deg after
+073_shotgun shot 4, 367.44 ms, 61 adjusted, largest pitch change 0.76309 deg before and 0.16323 deg after
+073_shotgun shot 5, 365.41 ms, 59 adjusted, largest pitch change 0.76353 deg before and 0.29559 deg after
+080 moving pistol, 5155 calls. Logged copies 218, replay copies 554. All 8 kicks and 4 rest views unchanged.
+080 shot 1, 300.26 ms to next kick, 48 adjusted, largest modeled recoil step 0.58335 -> 0.13197 deg
+080 shot 2, 400.66 ms to next kick, 64 adjusted, largest modeled recoil step 0.59540 -> 0.12607 deg
+080 shot 3, 400.27 ms to next kick, 64 adjusted, largest modeled recoil step 0.57969 -> 0.14521 deg
+080 shot 4, 465.53 ms to rest, 74 adjusted, largest modeled recoil step 0.60497 -> 0.13597 deg
+080 shot 5, 464.32 ms to rest, 85 adjusted, largest modeled recoil step 0.60968 -> 0.14437 deg
+080 shot 6, 469.60 ms to rest, 85 adjusted, largest modeled recoil step 0.60968 -> 0.11010 deg
+080 shot 7, 368.39 ms to next kick, 59 adjusted, largest modeled recoil step 0.60242 -> 0.13704 deg
+080 shot 8, 470.42 ms to rest, 75 adjusted, largest modeled recoil step 0.59588 -> 0.12544 deg
+080 plain capture, restart after a missed shot and six invalid refire cases passed.
+Excessive rotation and a 180 degree camera cut passed through unchanged.
+081 live, 50 left button presses, 20 discharges, 18 adjusted, 1133 views.
+083 replay, 20 adjusted shots, 14 handoffs, 6 returns, 1242 views. All kick and rest views unchanged.
+Shot 9, down age 81.605 ms, +61 views, max pitch step 0.7774 -> 0.3244 deg, modeled recoil step 0.5944 -> 0.1242 deg
+Shot 17, down age 73.132 ms, +48 views, max pitch step 0.5820 -> 0.1512 deg, modeled recoil step 0.5888 -> 0.1243 deg
+Prior pitch preserved for 1133 original adjustments, maximum height difference 0.00008890. No correction outside the 20 windows.
+Plain capture, expired/missing clicks, aim loss, disabled mouse fix, presentation gap, broken clocks, missing kick and 50 clicks without resets passed.
+082 T0007, 5406 calls, 38 presses, 24 heavy pistol shots. Live 4/24, 306 views. Replay 24/24, 1926 views, 8 handoffs, 16 returns.
+Original kick and rest views unchanged. No adjustments outside recovery. All 306 prior pitch corrections retained.
+Shot, time_ms, aim_deg, kick_deg, down_age_ms, adjusted, max_recoil_step_deg_in/out, max_position_step_in/out
+01, 487.264, -0.4559, 8.5031, 0.000, 80, 0.61366/0.12643, 0.026325/0.011755
+02, 1121.088, -11.2512, 8.5789, 0.000, 83, 0.62198/0.11512, 0.023438/0.009305
+03, 1589.500, -20.3802, 8.3999, 0.000, 81, 0.62241/0.14321, 0.020912/0.009160
+04, 2087.052, -29.3388, 7.8784, 0.000, 84, 0.60857/0.11714, 0.021530/0.010398
+05, 5087.931, -60.0000, 4.9015, 0.000, 89, 0.39618/0.06946, 0.011911/0.007287
+06, 5654.507, -48.9719, 6.4209, 0.000, 86, 0.53079/0.09118, 0.012737/0.010469
+07, 6121.622, -29.2263, 8.2750, 0.000, 78, 0.60255/0.26660, 0.021027/0.013295
+08, 6624.032, -14.1823, 8.5855, 0.000, 82, 0.62171/0.16017, 0.015205/0.004919
+09, 9556.577, 3.1354, 8.5300, 125.100, 74, 0.60574/0.15170, 0.013448/0.002882
+10, 10120.359, 7.3055, 8.3096, 0.000, 74, 0.59916/0.18556, 0.011290/0.002461
+11, 10691.597, 11.5934, 8.1223, 0.000, 76, 0.58080/0.16178, 0.008660/0.001505
+12, 11192.319, 17.8673, 7.7783, 0.000, 76, 0.56181/0.14317, 0.008133/0.001513
+13, 14122.010, 27.1004, 7.0951, 0.000, 86, 0.50769/0.09455, 0.008779/0.003936
+14, 14654.725, 34.1528, 6.5438, 0.000, 78, 0.43811/0.10080, 0.008346/0.004049
+15, 15123.137, 45.3371, 5.4206, 0.000, 77, 0.37452/0.09132, 0.008309/0.004606
+16, 15657.556, 55.2340, 4.3375, 0.000, 78, 0.30278/0.07447, 0.007758/0.004345
+17, 18592.035, 60.0002, 3.7826, 30.892, 72, 0.29189/0.06159, 0.000000/0.000000
+18, 19021.456, 60.0002, 3.1826, 0.000, 71, 0.29189/0.05866, 0.000000/0.000000
+19, 19454.122, 60.0002, 3.1826, 0.000, 78, 0.29727/0.06093, 0.000000/0.000000
+20, 19924.860, 60.0002, 3.4799, 0.000, 76, 0.30848/0.07013, 0.014542/0.008048
+21, 22853.483, -60.0000, 4.9015, 0.000, 82, 0.39618/0.06499, 0.011704/0.001955
+22, 23289.355, -59.3774, 4.9884, 0.000, 88, 0.40279/0.06858, 0.012109/0.002061
+23, 23756.428, -59.0632, 5.0319, 0.000, 89, 0.40609/0.06846, 0.012211/0.002057
+24, 24253.496, -59.0632, 5.0319, 0.000, 88, 0.40609/0.06541, 0.012205/0.001972
+Steep aim negative tests passed. Both limits require a matching kick, height, aim and input. Missing clocks or presses gave zero corrections.
+Unused tap expiry, consumed tap and shorter 100 ms refire window verified.
+Production two-slot playback matched all 5252 live decisions, pitch and XYZ within 0.000001.
+083 mixed T0002, 5252 calls, 12 pistol + 5 shotgun at both limits. 1289 identical correction decisions, 16 returns and 1 handoff.
+All 5252 statuses match the live trace. Max pitch difference 4.999567427e-11 deg, max position component difference 4.999947123e-10 world units.
+Mixed recording controls passed. No adjustments with no clicks, no timers, aim released, mouse fix off or baseline mode.
+Passed both profile changes, plain F6, no pan, mismatched clocks, invalid matrices, motion, aim release, timing gap, timer reset, zoom, NaN, presentation gap, thread change, mouse fix off, lost weapon, unsupported and duplicate timer pairs.
